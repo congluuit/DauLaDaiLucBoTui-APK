@@ -26,3 +26,6 @@ Nhập bản lưu sẽ thay tiến trình đang có, nên hãy sao chép bản h
 
 ## Không có trong GM
 Bảng này không có chức năng nhảy ải. Cửa sổ GM cũ của nhà phát triển đã bị tắt trong bản offline.
+
+## Cập nhật game
+Từ bản 1.1.0, mỗi lần mở lên có mạng, game tự hỏi GitHub xem có bản mới không. Bấm Cập nhật để tải, rồi bấm Cài đặt và xác nhận khi Android hỏi. Lần đầu Android sẽ đòi bật quyền cài ứng dụng cho game. Dữ liệu chơi vẫn còn sau khi cập nhật.
